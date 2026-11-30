@@ -11,7 +11,7 @@ A browser sender runs from a self-contained HTML file. The five shared Rust core
 
 ## Build requirements
 
-- Rust **1.99.1** or newer; `rust-toolchain.toml` pins 1.99.1, rustfmt, Clippy and the WASM target.
+- Rust **1.100.1** or newer. `rust-toolchain.toml` pins 1.100.1, rustfmt, Clippy and the WASM target.
 - Git **2.48+** for Git mode and isolated repository tests; ordinary file transfer does not invoke Git.
 - Python **3.9+** for development scripts; no Python packages are required. Use `python3` on
   Linux when `python` is unavailable. Node.js **22+** is needed only for browser development tests.

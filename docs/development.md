@@ -1,7 +1,7 @@
 # Build and test guide
 
 The repository's development entry points use Python 3.9+ and its standard library.
-No pip packages or PowerShell installation are required. Rust 1.99.1 is the minimum supported
+No pip packages or PowerShell installation are required. Rust 1.100.1 is the minimum supported
 version and the pinned toolchain in `rust-toolchain.toml`; the workspace uses edition 2021.
 `Cargo.toml` declares dependencies and `Cargo.lock` pins their resolved versions. Rustup installs
 rustfmt, Clippy and `wasm32-unknown-unknown` with it. Git integration tests require Git 2.48+ on PATH. Browser checks also need Node.js 22+. On Linux, substitute `python3`
