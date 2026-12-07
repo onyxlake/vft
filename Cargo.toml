@@ -15,7 +15,7 @@ vft-visual = { path = "crates/vft-visual" }
 vft-sender = { path = "crates/vft-sender" }
 vft-receiver = { path = "crates/vft-receiver" }
 sha2 = { version = "0.11.2", default-features = false }
-windows = { version = "0.62.2", features = ["Win32_Foundation", "Win32_Graphics_Gdi", "Win32_System_LibraryLoader", "Win32_UI_WindowsAndMessaging", "Win32_UI_Input_KeyboardAndMouse", "Win32_UI_HiDpi"] }
+windows = { version = "0.101.0", features = ["Win32_Foundation", "Win32_Graphics_Gdi", "Win32_System_LibraryLoader", "Win32_UI_WindowsAndMessaging", "Win32_UI_Input_KeyboardAndMouse", "Win32_UI_HiDpi"] }
 
 [workspace.lints.rust]
 unsafe_op_in_unsafe_fn = "deny"
